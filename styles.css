@@ -1,0 +1,51 @@
+body {
+    background-image: url('background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+html {
+    color: white;
+    text-align: center;
+    font-family: 'THE AMAZING SPIDER-MAN', sans-serif;
+    margin-top: 50px;
+
+}
+main{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+button {
+    font-family: 'THE AMAZING SPIDER-MAN', sans-serif;
+    background-color: red;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+   border: 2px solid black;
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+input {
+    font-family: 'arial', sans-serif;
+    font-weight: bold;
+    color: black;
+    border: 2px solid black;
+
+}
